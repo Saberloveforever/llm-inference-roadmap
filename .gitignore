@@ -1,0 +1,14 @@
+# Python 虚拟环境与缓存
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# 本地环境与大文件
+.env
+.DS_Store
+*.log
+*.tmp
+experiments/raw_large/
